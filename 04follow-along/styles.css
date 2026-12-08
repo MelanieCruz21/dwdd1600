@@ -1,0 +1,28 @@
+/* Unit 04 follow-along: external CSS for both pages */
+* { box-sizing: border-box; }
+body { margin: 0; background-color: #f5f6f0; color: #273e3a; font-family: 'Nunito', Arial, sans-serif; font-size: 17px; line-height: 1.6; }
+.wrap { width: min(92%, 960px); margin: 0 auto; }
+header { background-color: #315f5a; color: #fff; padding: 28px 0 24px; }
+.site-name { font-size: 2rem; font-weight: 700; }
+header p { margin: 2px 0 0; color: #e3efea; }
+/* Horizontal navigation with comfortable touch targets */
+nav { background-color: #dce8df; border-bottom: 3px solid #a9c1b1; }
+nav ul { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style-type: none; }
+nav a { display: flex; align-items: center; min-height: 48px; padding: 8px 20px; border-radius: 6px; color: #20443e; font-weight: 700; text-decoration: none; }
+nav a:hover, nav a:focus-visible { background-color: #b9d0c0; }
+nav a.current { background-color: #315f5a; color: #fff; }
+main { padding: 28px 0 48px; }
+h1 { font-size: 2rem; color: #234c46; margin: 0 0 16px; }
+h2 { font-size: 1.4rem; color: #315f5a; margin-top: 28px; border-bottom: 2px solid #b9d0c0; padding-bottom: 5px; }
+p { margin: 12px 0; }
+main a { color: #155c62; font-weight: 700; }
+main a:hover, main a:focus-visible { color: #8b4c25; }
+.feature-list { list-style-type: square; }
+main ul, main ol { padding-left: 30px; margin: 12px 0 22px; }
+main li { padding: 3px 0; }
+dl { background-color: #fff; border: 2px solid #c5d6ca; border-radius: 10px; padding: 18px 22px; }
+dt { font-weight: 700; margin-top: 10px; }
+dd { margin-left: 18px; }
+footer { background-color: #315f5a; color: #fff; padding: 20px 0; font-size: 0.9rem; }
+footer p { margin: 0; }
+@media (max-width: 500px) { .site-name { font-size: 1.65rem; } h1 { font-size: 1.65rem; } nav a { padding: 8px 14px; } }
