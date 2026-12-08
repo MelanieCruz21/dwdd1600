@@ -1,0 +1,34 @@
+/* Unit 04: shared styles for my art portfolio */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background-color: #F8F5FC; color: #302B38; font-family: "Nunito Sans", Arial, sans-serif; font-weight: 400; font-size: 16px; line-height: 1.65; }
+header { background-color: #DED4EF; padding: 24px 16px; text-align: center; border-bottom: 3px solid #51406F; }
+.site-name { display: block; font-size: 28px; font-weight: 700; color: #51406F; }
+header p { margin: 4px 0 0; }
+/* Navigation uses flexbox and large tap targets */
+nav { background-color: #51406F; }
+nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style-type: none; padding: 8px 12px; margin: 0; }
+nav li { margin: 0; padding: 0; }
+nav a { display: flex; align-items: center; min-height: 48px; padding: 10px 22px; color: #FFFFFF; font-weight: 700; text-decoration: none; border-radius: 7px; }
+nav a:hover, nav a:focus-visible { background-color: #DED4EF; color: #302B38; }
+nav a[aria-current="page"] { background-color: #F8F5FC; color: #51406F; text-decoration: underline; text-underline-offset: 4px; }
+main { max-width: 850px; padding: 28px 24px 48px; margin: 0 auto; }
+h1 { font-size: 32px; color: #51406F; line-height: 1.25; margin: 0 0 20px; }
+h2 { font-size: 23px; color: #51406F; line-height: 1.3; margin: 28px 0 10px; }
+p { margin: 0 0 16px; }
+/* Links within the content have a separate hover state */
+main a { color: #51406F; text-decoration: underline; text-underline-offset: 2px; }
+main a:hover, main a:focus-visible { color: #8A345B; background-color: #F4E4EB; }
+main ul { list-style-type: square; padding-left: 32px; margin: 8px 0 20px; }
+main ol { list-style-type: decimal; padding-left: 32px; margin: 8px 0 20px; }
+main li { padding-left: 5px; margin-bottom: 6px; }
+dl { background-color: #FFFFFF; border: 2px solid #DED4EF; border-radius: 10px; padding: 16px 20px; margin: 12px 0 24px; }
+dt { font-weight: 700; color: #51406F; margin-top: 10px; }
+dt:first-child { margin-top: 0; }
+dd { margin: 2px 0 12px 16px; }
+.image-box { background-color: #DED4EF; border: 2px solid #51406F; border-radius: 12px; padding: 20px 26px; margin: 24px 0; }
+.image-box h2 { margin-top: 0; }
+address { font-style: normal; background: #FFFFFF; border-left: 4px solid #C989A3; padding: 14px 18px; margin-bottom: 18px; }
+footer { background-color: #DED4EF; border-top: 2px solid #51406F; text-align: center; padding: 18px 12px; }
+footer p { margin: 0; font-size: 14px; }
+@media (max-width: 500px) { main { padding: 22px 16px 36px; } h1 { font-size: 27px; } h2 { font-size: 21px; } nav a { padding: 10px 18px; } }
